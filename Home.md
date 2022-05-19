@@ -25,8 +25,9 @@ So I put my tool to disposition of people freely.
 - I am a Unity VR developer for Quest, new tech and Lynr-R (soon). But I am really wondering what my program OMI would do in the Quality Assurance for gaming industry. So if you are in this field and want to propose some spread job to test the idea. Feel free to contact me. 
 - If you are someone that want to work in the industry and want to use OMI to do that feel free to contact me too ;)
 
-#So where do you start ?
-- If you just want to download: 
-https://openmacroinput.com/
--If you want to learn coding through wow: 
+# So where do you start ?  
+ 
+- If you just want to download:   
+https://openmacroinput.com/  
+- If you want to learn coding through wow:   
 [Wiki page Learn to code](https://github.com/EloiStree/2020_12_27_WowFarmingBot/wiki/LearnToCodeThroughWowBots)
